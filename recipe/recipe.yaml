@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.4.1"
+  version: "1.4.2"
 
 package:
   name: marisa-trie
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/m/marisa-trie/marisa_trie-${{ version }}.tar.gz
-  sha256: 44ce3bdbeb7c950d463e460184fc3e18702df9ef0edb826bac672fd789fb1d20
+  sha256: 036bea00b28251e9842d91c3cd1a065038b3cd2c499a65c4201c454388d2eb5f
 
 build:
-  number: 2
+  number: 0
   script: ${{ PYTHON }} -m pip install . --no-deps --ignore-installed -vv
 
 requirements:
